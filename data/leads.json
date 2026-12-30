@@ -676,8 +676,8 @@
       "last": "Curran",
       "brand": "Pure Born",
       "niche": "Cosmetics",
-      "linkedin": "http://www.linkedin.com/in/hannah-curran-8a6191140",
-      "store": "https://www.amazon.com/sp?seller=A25UEFKMOL2RII",
+      "linkedin": "https://www.linkedin.com/in/hannah-curran-8a6191140/",
+      "store": "https://www.amazon.ae/stores/PureBorn/page/05F098A4-11E1-430D-A4B8-57F470BA619A",
       "stage": "connected",
       "profile": "Misbah",
       "messages": [
@@ -686,7 +686,9 @@
           "text": "Hi Hannah, Thanks for connecting!"
         }
       ],
-      "pains": []
+      "pains": [],
+      "copyNotes": " 🌍 MARKET: Amazon UAE (amazon.ae) - International seller. Product focus: Natural/Organic products on UAE market.",
+      "updatedAt": 1798671068378
     },
     {
       "id": "liz-reynolds",
