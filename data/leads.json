@@ -458,11 +458,43 @@
       "profile": "Misbah",
       "messages": [
         {
+          "ts": 1733180400000,
           "from": "us",
-          "text": "Hi Victor, Thanks for connecting!"
+          "text": "Hi Victor,\n\nThanks for connecting!\n\nAlways nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business!\n\nLooking forward to being in touch."
+        },
+        {
+          "ts": 1735616400000,
+          "from": "us",
+          "text": "Hi Victor, One quick thought — I work with beauty brands optimizing their Amazon presence. Quick question: how is Probelle performing on Amazon right now? Are you finding the platform is becoming a meaningful channel for you, or is most of your growth still through traditional retail? Always curious to hear what's working for beauty brands!"
         }
       ],
-      "pains": []
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733180400000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735616400000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "updatedAt": 1798668825992
     },
     {
       "id": "mumtaz-hassan",
