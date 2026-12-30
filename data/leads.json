@@ -182,12 +182,51 @@
       "last": "Min",
       "brand": "UNLIMEAT Inc",
       "niche": "Food and Beverage",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/keum-chae-min-17b23519b/",
+      "store": "https://www.amazon.com/stores/UNLIMEAT/page/F6C0AEF4-C2B8-4BED-B310-8678DDBEB48D",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1702806060000,
+          "from": "us",
+          "text": "Hi Keum Chae, congrats on what you've built with UNLIMEAT — plant-based jerky with 31g protein from upcycled plants is a really compelling angle. Just curious, how's the Amazon side going for you? Always love hearing how founders are approaching growth on the platform."
+        },
+        {
+          "ts": 1735616400000,
+          "from": "us",
+          "text": "Hi Keum Chae, Quick observation on UNLIMEAT's positioning: you're solving a real problem — convincing traditional jerky lovers that plant-based can taste authentic. That's tough positioning on Amazon.\n\nI'm curious: how are you balancing premium pricing for upcycled plant-based jerky against conventional jerky brands that dominate the category? And with product education being critical, how's your review velocity comparing to traditional jerky?\n\nI work with CPG founders scaling niche protein categories on Amazon. The plant-based jerky space is exploding, but it requires a different strategy than commodity jerky. Would be great to compare notes on what's working for UNLIMEAT."
+        }
+      ],
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1702806060000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735616400000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "storeVerified": true,
+      "copyNotes": "✅ STORE VERIFIED - Amazon.com (US Market)\n\n🏢 COMPANY:\n- CEO & Founder: Keum Chae Min\n- Brand: UNLIMEAT Inc\n- Position: Plant-based protein/jerky innovator\n- Mission: Better protein from upcycled plants\n\n📦 PRODUCT LINE:\n- Plant-based jerky with 31g protein per serving\n- Made from upcycled plants (sustainability focus)\n- Multiple flavor varieties\n- Grass-Friendly & Beefy positioning\n- Korean All-Time Favorite Flavors\n\n🎯 KEY POSITIONING:\n- Tagline: 'Better Protein From Upcycled Plants'\n- Key claim: 'Looks & Taste Like Jerky' (authentication focus)\n- Attributes: Vegan, High Protein, Low Fat, Non-GMO, No MSG\n- Strategy: 'Lean Power - Low Fat & High Protein'\n- Design: Professional product photography, lifestyle content\n\n🌱 SUSTAINABILITY FOCUS:\n- Upcycled plant-based ingredients\n- Environmentally conscious positioning\n- Appeals to eco-conscious consumers\n\n💡 PAIN POINTS IDENTIFIED:\n- Authentication challenge: Convincing jerky lovers plant-based works\n- Premium pricing positioning vs. conventional jerky brands\n- Product education required (niche/emerging category)\n- Review velocity pressure (fewer reviews in niche)\n- Category awareness (plant-based still emerging on Amazon)\n- Supply chain complexity (upcycled ingredients)\n- Market differentiation in growing plant-based space\n- Consumer perception: Proving taste equals conventional jerky\n\n📊 MARKET OPPORTUNITY:\n- Plant-based jerky space is 'exploding'\n- Niche requires different Amazon strategy than commodity\n- Growing mainstream acceptance of plant-based proteins\n- Premium positioning justified by quality/sustainability\n- Founder-driven brand authenticity advantage\n\n📢 MESSAGING STRATEGY NOTES:\n- FU #1: Generic opener (3:21 AM Dec 17)\n- FU #2: PAIN POINT strategy deployed (4:54 AM TODAY)\n- Focus: Positioning challenges, pricing strategy, review velocity\n- Expected: Higher reply velocity with problem-focused approach\n- Positioning: Expert in niche protein category scaling",
+      "updatedAt": 1798674950252
     },
     {
       "id": "nina-obrecht",
