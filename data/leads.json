@@ -801,14 +801,63 @@
       "profile": "Misbah",
       "messages": [
         {
+          "ts": 1735014000000,
           "from": "us",
-          "text": "Hi Michael, impressed by what you have built with Four Elephants."
+          "text": "Just curious, have you ever sold products on Amazon, or are you currently selling on the platform?"
+        },
+        {
+          "ts": 1735015080000,
+          "from": "them",
+          "text": "We sell nuclear reactors that fit in a standard shipping container. You tell me."
+        },
+        {
+          "ts": 1735018740000,
+          "from": "us",
+          "text": "Haha, that's quite an interesting business 😄 I work with Amazon brands, helping them scale through PPC and account management. Just curious to learn more about your business and experience with e-commerce."
+        },
+        {
+          "ts": 1734873600000,
+          "from": "us",
+          "text": "Hi Michael, Impressed by what you've built with Four Elephants — the Asian grocery line (Premium Thai Jasmine Rice, coconut milk, sauces) is well-executed on Amazon with strong branding across the product range.\n\nAs a builder of brands and companies, curious — how's the Amazon channel performing for Four Elephants? Always interested in hearing from founders scaling food brands on the platform."
+        },
+        {
+          "ts": 1735017240000,
+          "from": "them",
+          "text": "Wrong four elephants. Sorry."
         }
       ],
       "pains": [
         "images",
         "aplus"
-      ]
+      ],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1735014000000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735018740000
+        },
+        {
+          "num": 3,
+          "sentAt": 1734873600000
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "copyNotes": "⚠️ CLARIFICATION NEEDED: Michael DeVault responded 'Wrong four elephants. Sorry.' - Indicates multiple 'Four Elephants' brands exist. Current data targets Asian grocery line but Michael may own different business. Recommend follow-up to clarify correct Four Elephants brand before continuing outreach. Business appears to be brand builder/holding company model.",
+      "updatedAt": 1798669185657
     },
     {
       "id": "jamie-smith",
