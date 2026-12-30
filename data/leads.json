@@ -682,13 +682,45 @@
       "profile": "Misbah",
       "messages": [
         {
+          "ts": 1733180400000,
           "from": "us",
-          "text": "Hi Hannah, Thanks for connecting!"
+          "text": "Hi Hannah,\n\nThanks for connecting!\n\nAlways nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business!\n\nLooking forward to being in touch."
+        },
+        {
+          "ts": 1735616400000,
+          "from": "us",
+          "text": "Hi Hannah, Just checked out Pure Born on Amazon UAE — really impressed! The organic bamboo positioning is gold, and your 10,000+ 5-star reviews show strong product-market fit. I noticed you've got bestsellers across multiple categories (nappies, wipes, training pants, swim pants).\n\nQuick question: with that level of social proof and certifications (\"Certified to Be Trusted\"), how are you currently scaling your Amazon UAE presence? Are you looking to expand to other regional Amazon markets, or maximizing UAE first?\n\nWould be great to chat and explore opportunities!"
         }
       ],
       "pains": [],
-      "copyNotes": " 🌍 MARKET: Amazon UAE (amazon.ae) - International seller. Product focus: Natural/Organic products on UAE market.",
-      "updatedAt": 1798671068378
+      "copyNotes": "✅ STORE VERIFIED - Amazon UAE (amazon.ae)\n\n📦 PRODUCT LINE:\n- Organic Bamboo Nappies/Diapers (bestsellers)\n- Pure Moisture Wipes (certified)\n- Bamboo Training Pants (eco-friendly)\n- Bio-Based Swim Pants\n- Multiple size options\n\n⭐ SOCIAL PROOF:\n- 10,000+ 5-star reviews\n- Multiple bestsellers across categories\n- Strong review ratings (4-5 stars average)\n- Bestseller badge on key products\n\n🏆 BRAND POSITIONING:\n- Tagline: 'only pure goodness'\n- Focus: 'stay pure' - Gentle comfort & trusted protection\n- Tagline: 'Trusted by parents, loved by little ones'\n- Core message: Safe, tested, organic approach\n\n✅ CERTIFICATIONS:\n- Certified to Be Trusted (official badge)\n- Allergy UK certified\n- Eco-certifications\n- Vegan certifications\n- Multiple quality seals\n\n💰 PRICING STRATEGY:\n- Range: AED 6 to AED 244\n- Multiple price tiers (value to premium)\n- Subscribe & Save available\n- Free shipping options\n\n🌍 MARKET:\n- Amazon UAE (amazon.ae) - Primary market\n- UAE/Middle East focus\n- Prime shipping available\n- Potential for regional expansion (other Amazon markets)\n\n📈 SALES VELOCITY:\n- Multiple bestsellers\n- 100+ reviews on many SKUs\n- Strong repeat purchase indicators\n- Professional brand management visible",
+      "updatedAt": 1798671217867,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733180400000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735616400000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "storeVerified": true
     },
     {
       "id": "liz-reynolds",
