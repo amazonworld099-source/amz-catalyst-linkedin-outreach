@@ -142,8 +142,39 @@
       "store": "https://www.amazon.com/stores/It%27s+Skinny/page/652E9851-6BCD-40E7-B5DB-3CAC24A24F62",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1798667969000,
+          "from": "us",
+          "text": "Hi Elad, Impressive positioning with It's Skinny — love how you're capturing the GLP-1 wellness trend with low-carb pasta & konjac noodles. Quick question: how is your Amazon strategy evolving as this category explodes? I work with CPG founders scaling categories. Would love to exchange insights!"
+        }
+      ],
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1798667969000
+        },
+        {
+          "num": 2
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "updatedAt": 1798667969000
     },
     {
       "id": "keum-chae-min",
