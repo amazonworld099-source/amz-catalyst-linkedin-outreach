@@ -54,8 +54,39 @@
       "store": "https://www.amazon.com/sp?seller=A1WJS2AKKDFBBR",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1798666796000,
+          "from": "us",
+          "text": "Hi Steve, Impressive work with American Stitchco! I work with Amazon sellers in the industrial materials space. Are you currently selling on Amazon? Would love to chat and see if there's an opportunity to collaborate."
+        }
+      ],
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1798666796000
+        },
+        {
+          "num": 2
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "updatedAt": 1798666796000
     },
     {
       "id": "meryl-kennedy",
