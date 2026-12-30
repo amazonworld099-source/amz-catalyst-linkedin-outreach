@@ -240,11 +240,17 @@
       "profile": "Misbah",
       "messages": [
         {
+          "ts": 1734873600000,
           "from": "us",
-          "text": "Hi Yassin, Thanks for connecting!"
+          "text": "Hi Yassin, really impressed by what you've built with Afia — the journey from a kitchen in Syria to national distribution with authentic Mediterranean products is compelling. Your spice line (Aleppo Pepper, Za'atar, Baharat 7 Spice) and meal offerings across Amazon and national retail — how's the Amazon channel performing for you right now? Always interested in hearing how founders navigate that growth."
         },
         {
-          "ts": 1798668303000,
+          "ts": 1735014900000,
+          "from": "us",
+          "text": "Hi Yassin, just wanted to follow up on my previous message. Curious to hear how Amazon as contributing to Afia's growth so far. Is it becoming a meaningful sales channel for you, or is most of the growth still coming from retail?"
+        },
+        {
+          "ts": 1735614900000,
           "from": "us",
           "text": "Hi Yassin, One last thought — noticed Afia's strong seasonal strategy (\"Spice up your holidays\"). As we head into Q1, are you planning a fresh campaign for Amazon? Many Mediterranean brands are seeing 40-60% spike in spice sales Q1-Q2. Would be curious if that's tracking for you or if retail is driving most of the momentum!"
         }
@@ -252,7 +258,33 @@
       "pains": [],
       "storeVerified": true,
       "copyNotes": "Afia Foods - Authentic Mediterranean brand from Syria to national distribution. Brand messaging: 'MEDITERRANEAN MORE OFTEN' + 'Saha wa afia!' (Arabic greeting). Product line: Premium spices (Aleppo Pepper, Za'atar, Baharat 7 Spice) + meal offerings (Falafel, Nirbah). Strategic focus: Holiday & festive recipes, seasonal marketing ('Spice up your holidays with afia'). Multi-channel: Amazon + national retail distribution. Positioning: Authentic Mediterranean products with modern flavors. Branding: Warm red color scheme, recipe-focused content, meal inspiration. Best sellers visible on Amazon. Journey: Kitchen in Syria → national distribution. Scaling across Amazon and retail channels.",
-      "updatedAt": 1798668303000
+      "updatedAt": 1798668419755,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1734873600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735014900000
+        },
+        {
+          "num": 3,
+          "sentAt": 1735614900000
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "susanne-wagner",
