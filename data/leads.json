@@ -547,13 +547,45 @@
       "profile": "Misbah",
       "messages": [
         {
+          "ts": 1732591920000,
           "from": "us",
-          "text": "Hi Jennifer, Thanks for connecting!"
+          "text": "Hi Jennifer,\n\nThanks for connecting!\n\nAlways nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business!\n\nLooking forward to being in touch."
+        },
+        {
+          "ts": 1735616400000,
+          "from": "us",
+          "text": "Hi Jennifer, Just checked out Tampon Tribe on Amazon — really impressed! Your mission to revolutionize the $40B period care industry with organic, sustainable products is powerful. I noticed you've got a full product ecosystem: tampons, pads, liners, period underwear, menstrual cups — all 100% organic certified.\n\nThe \"sustainability for people + the planet\" messaging is resonating, and 4.3M+ cycles made sustainable shows real impact.\n\nQuick question: how is Amazon performing as a channel for Tampon Tribe right now? With that level of mission-driven positioning and product depth, curious — are you scaling Amazon aggressively, or is it one of several channels?\n\nWould be great to chat about your growth strategy!"
         }
       ],
       "pains": [],
-      "copyNotes": " 🇺🇸 MARKET: Amazon.com (US Market) - Women's health/FemTech category.",
-      "updatedAt": 1798671396529
+      "copyNotes": "✅ STORE VERIFIED - Amazon.com (US Market)\n\n🏢 COMPANY:\n- CEO & Co-Founder: Jennifer Eden\n- Mission: Revolutionize the $40B period care industry\n- Core values: Purpose, passion, sustainability\n\n📦 PRODUCT ECOSYSTEM:\n- Organic Tampons (100% Certified Third-Party Organic Cotton)\n- Organic Pads (sustainable, eco-friendly)\n- Organic Liners (certified organic)\n- Period Underwear ('Made for Everyday Confidence')\n- Menstrual Cups (reusable, sustainable)\n- Best sellers across all categories\n\n⭐ IMPACT & POSITIONING:\n- 4,313,723 cycles made more sustainable\n- Tagline: 'Save your body & the earth'\n- Community focus: 'Welcome to your tribe'\n- Mission: 'Safer products + cleaner future'\n- Messaging: 'Sustainability for people + the planet'\n- Certified organic positioning (100% verified)\n\n🎯 BRAND STORY:\n- Founded with vision for safer period care\n- Purpose-driven, mission-focused leadership\n- Focused on revolutionizing period care industry\n- Emphasis on trust and transparency\n- Product depth shows category leadership\n\n🌍 MARKET STRATEGY:\n- Amazon.com (US primary market visible)\n- Multi-channel approach (implied)\n- Product ecosystem suggests omnichannel distribution\n- Sustainability messaging appeals to conscious consumers\n- Price positioning: Premium organic/sustainable\n\n💡 KEY OPPORTUNITIES:\n- Full product ecosystem ready for multi-channel scaling\n- Strong mission-driven branding for content/influencer marketing\n- High-impact sustainability metrics for social proof\n- Potential for regional/international expansion\n- Subscription/recurring revenue model opportunity (menstrual products category)",
+      "updatedAt": 1798671656994,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732591920000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735616400000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "storeVerified": true
     },
     {
       "id": "gabriela-silva",
