@@ -10,8 +10,39 @@
       "store": "https://www.amazon.com/sp?seller=A2T3VYSNU1UUC0",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1798666140000,
+          "from": "us",
+          "text": "Hi Christiane, Came across your profile and impressed by your work in B2B Beauty. By the way, are you selling on Amazon?"
+        }
+      ],
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1798666140000
+        },
+        {
+          "num": 2
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "updatedAt": 1798666140000
     },
     {
       "id": "steve-luelf",
