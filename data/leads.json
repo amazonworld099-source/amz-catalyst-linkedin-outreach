@@ -98,8 +98,39 @@
       "store": "https://www.amazon.com/stores/4SisterRice/page/0CC8832D-2120-46DD-A2BD-B0930270602D",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1798667473000,
+          "from": "us",
+          "text": "Hi Meryl, Impressive mission with 4Sisters Rice, \"Grown for Taste\" resonates! Quick question: how is your organic line performing on Amazon vs. your conventional products? I work with sellers scaling their categories. Would love to learn more about your strategy!"
+        }
+      ],
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1798667473000
+        },
+        {
+          "num": 2
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "updatedAt": 1798667473000
     },
     {
       "id": "elad-barkan",
