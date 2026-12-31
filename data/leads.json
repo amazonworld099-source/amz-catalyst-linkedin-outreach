@@ -562,12 +562,49 @@
       "last": "Wagner",
       "brand": "Krimson Klover",
       "niche": "Clothing/Fashion",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/susanne-wagner-4267128/",
+      "store": "https://www.amazon.com/s?srs=20793415011&rh=p_89%3AKrimson%2BKlover",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hi Susanne, impressed by what Krimson Klover is doing — the women's apparel line on Amazon is well-executed with strong product photography and variety. Your presence across multiple categories shows smart positioning.\n\nAs Director of Sales, curious — how are you approaching growth and partnerships with sellers or brands right now? Always interested in connecting with established players in the space."
+        },
+        {
+          "ts": 1798686191483,
+          "from": "us",
+          "text": "Hi Susanne, following up on my earlier message.\n\nI took a closer look at Krimson Klover on Amazon — really impressive catalog. 40+ SKUs, strong brand consistency, and the sustainable materials angle is a great differentiator in women's activewear.\n\nOne thing I noticed: several of your top products like the Gondola Top and Switchback Jacket are priced $134-$249 but the listings don't have A+ Content or lifestyle imagery that matches that premium positioning. At that price point, shoppers need more visual storytelling before they click \"Add to Cart.\"\n\nWould it be worth a quick 2-min walkthrough of what I'd prioritize to boost conversion on your top listings? No strings attached."
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798686191483,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798686191483
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "sammy-esquenazi",
