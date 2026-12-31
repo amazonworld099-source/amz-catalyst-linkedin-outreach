@@ -338,12 +338,50 @@
       "last": "Geueke",
       "brand": "",
       "niche": "Design Services",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/christophergeueke/",
       "store": "",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1702809780000,
+          "from": "us",
+          "text": "Hi Christopher, impressed by your design work across branding, packaging, and e-commerce — that's exactly what Amazon brands need.\n\nQuick question — are you selling your own products on Amazon, or are you primarily providing design/branding services to other sellers?"
+        },
+        {
+          "ts": 1735616400000,
+          "from": "us",
+          "text": "Hi Christopher, Following up on my earlier message — I'm trying to understand your business model better.\n\nFrom your profile, I see you work on design, branding, packaging, and e-commerce for brands. Quick clarification: Are you primarily a designer/agency serving Amazon brands, or do you also have your own product lines on Amazon?\n\nThe reason I ask: if you're advising Amazon sellers on design/branding strategy, we might have mutual interests. If you're selling products yourself, different conversation. Either way, I'd love to understand what you're building.\n\nWhat's your primary focus right now?"
+        }
+      ],
+      "pains": [],
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1702809780000
+        },
+        {
+          "num": 2,
+          "sentAt": 1735616400000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ],
+      "copyNotes": "⚠️ SPECIAL CASE - Business Model Discovery\n\n👤 PROFILE:\n- Graphic Designer | Brand Designer | Digital & Print Design | Photography, Motion & E-Commerce\n- Primary focus: Design services for brands\n- Expertise: Branding, packaging, e-commerce design\n\n🎯 BUSINESS MODEL UNCLEAR - CLARIFICATION NEEDED:\n- Does NOT appear to have own Amazon store\n- Likely B2B service provider (designer/agency)\n- May work with Amazon sellers on design/branding\n- Potential value: Connector in Amazon brand ecosystem\n\n📊 CONTACT STRATEGY:\n- FU #1: Generic opener (Dec 17, 4:03 AM) - Asked about business model\n- FU #2: Clarification follow-up (TODAY) - Asking for specific clarity\n- Approach: Discovery-based (not pain point - need to understand first)\n- Expected: Will respond with business model clarity\n\n💡 TWO POSSIBLE OUTCOMES:\n1. If B2B Services: Potential partnership/referral opportunity\n2. If B2C Products: Continue with normal pain point strategy\n\n📌 NEXT STEP:\n- Wait for response on business model\n- If services: Pivot to collaboration/partnership discussion\n- If products: Request Amazon store link for personalized outreach\n- Status: Discovery phase - awaiting clarification",
+      "updatedAt": 1798681487259
     },
     {
       "id": "yassin-sibai",
