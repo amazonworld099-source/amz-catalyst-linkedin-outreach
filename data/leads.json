@@ -1407,12 +1407,49 @@
       "last": "Drane",
       "brand": "SAWA SAWA",
       "niche": "Fashion",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/annedrane/",
+      "store": "https://www.amazon.com/stores/SAWASAWA/page/36953465-B209-4483-B001-1E3785248418",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732564800000,
+          "from": "us",
+          "text": "Hi Anne, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Anne! I looked up SAWA SAWA on Amazon — love the craftsmanship. Handcrafted, purpose-driven brands like yours can fetch higher prices on Amazon because the story sells as the product. Here's what I noticed though: most artisan brands that scale fast use strong on A+ content that really shows the hands, the craft, and the impact — plus keyword coverage around ethical, handmade, Kenya-made. I work with mission-driven brands to unlock that potential. Would it be okay if I send a quick 2.5-min Loom walking through what I'd prioritize for SAWA SAWA? 👍"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798784776285,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732564800000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "adriana-rosales",
