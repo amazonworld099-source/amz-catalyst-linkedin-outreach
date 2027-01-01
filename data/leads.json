@@ -800,12 +800,55 @@
       "last": "Hodge",
       "brand": "OTTera Inc and Toon Goggles Inc",
       "niche": "Entertainment",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/otterash/",
       "store": "",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Stephen, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Stephen! Thanks for connecting! Quick question — does Toon Goggles (or OTTera) sell physical products on Amazon? I work specifically with Amazon brands on growth strategy, so want to make sure I'm reaching out to the right people. 👍"
+        },
+        {
+          "ts": 1798781590905,
+          "from": "us",
+          "text": "Hi Stephen, Following up! I took a quick look at entertainment/toy brands on Amazon and noticed most leave 30-40% conversion on the table because of weak lifestyle imagery, poor A+ content, and missed seasonal opportunities. If Toon Goggles or OTTera sells on Amazon, I'd love to show you what top performers in the entertainment space are doing differently. Are you the right person to chat with about this?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798781590905,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798781590905
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "darin-milman",
