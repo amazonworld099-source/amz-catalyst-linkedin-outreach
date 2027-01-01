@@ -2207,12 +2207,49 @@
       "last": "Boyatt",
       "brand": "Bevee",
       "niche": "Wellness",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/natalieboyatt/",
+      "store": "https://www.amazon.com/stores/Bevee/page/33DBD411-09A4-4798-A54F-9928928364D1",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1734184200000,
+          "from": "us",
+          "text": "Hi Natalie, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798795676629,
+          "from": "us",
+          "text": "Hi Natalie, I looked at Bevee on Amazon — love the \"one-hand, no-hassle, no-mess\" positioning and the reusable drink carrier innovation. That's a powerful differentiator, especially with the founder/inventor angle and sustainability focus. Here's what I noticed: Your brand has strong product innovation and solid convenience positioning, but most reusable/sustainability brands leave 15-25% conversion on the table because their A+ content doesn't connect the sustainability story to different buyer needs. Customers searching \"reusable drink carrier\" or \"eco-friendly cup holder\" or \"coffee caddy for delivery\" or \"multi-cup beverage carrier\" should land on your products, but your A+ doesn't make those keyword connections clear. Your inventor/patent story and sustainability angle are gold — they need stronger integration to unlock that eco-conscious, convenience-driven consumer conversion. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798795676629,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1734184200000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798795676629
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "anne-heloise-chavin",
