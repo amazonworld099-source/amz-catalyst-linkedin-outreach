@@ -628,23 +628,33 @@
           "text": "Hey Sammy! I looked up Josmo Shoe Corp on Amazon — solid brand with a great heritage. Footwear is one of the most competitive categories on the platform, but also one of the highest-converting.\n\nMost shoe brands I work with are leaving 20-30% conversion on the table because of listing imagery and keyword strategy.\n\nDid you ever shop Josmo in the 90s? I put together a Loom walkthrough showing exactly what I'd prioritize for Josmo. Want me to send it over?"
         },
         {
-          "ts": 1798780593446,
+          "ts": 1798780440000,
           "from": "us",
           "text": "Hi Sammy,\n\nQuick follow-up on the insights I mentioned. I took another look at your top performers on Amazon — the classic white sneaker and the kids' collection are solid. But here's what jumped out:\n\nMost footwear brands see 40-60% conversion lifts just by:\n1. Adding lifestyle/on-foot imagery (not just product shots)\n2. Fixing keyword gaps in your bullet points\n3. Updating A+ content with size/fit guidance\n\nJosmo has the heritage and brand recognition — you're leaving money on the table with the listing presentation.\n\nI put together a Loom walkthrough showing exactly what I'd prioritize for your top 3 SKUs. Want me to send it over?"
         },
         {
-          "ts": 1798780593446,
+          "ts": 1798780440000,
           "from": "them",
           "text": "Thanks"
         },
         {
-          "ts": 1798780593446,
+          "ts": 1798780440000,
           "from": "us",
           "text": "You're welcome"
+        },
+        {
+          "ts": 1798780873074,
+          "from": "us",
+          "text": "Hi Sammy!"
+        },
+        {
+          "ts": 1798780873074,
+          "from": "us",
+          "text": "Quick follow-up on the insights I mentioned. I took another look at your top performers on Amazon — the classic white sneaker and the kids' collection are solid. But here's what jumped out:\n\nMost footwear brands see 40-60% conversion lifts just by:\n1. Adding lifestyle/on-foot imagery (not just product shots)\n2. Fixing keyword gaps in your bullet points\n3. Updating A+ content with size/fit guidance\n\nJosmo has the heritage and brand recognition — you're leaving money on the table with the listing presentation.\n\nI put together a Loom walkthrough showing exactly what I'd prioritize for your top 3 SKUs. Want me to send it over?"
         }
       ],
       "pains": [],
-      "updatedAt": 1798780593446,
+      "updatedAt": 1798780873074,
       "followUps": [
         {
           "num": 1,
@@ -656,10 +666,11 @@
         },
         {
           "num": 3,
-          "sentAt": 1798780593446
+          "sentAt": 1798780440000
         },
         {
-          "num": 4
+          "num": 4,
+          "sentAt": 1798780873074
         },
         {
           "num": 5
