@@ -912,12 +912,55 @@
       "last": "Zlotkin",
       "brand": "SeekALeak",
       "niche": "Technology",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/robyn-zlotkin-495498/",
+      "store": "https://www.amazon.com/stores/SWORDPERFORMANCE/page/F7140A4D-4B99-4312-ACF3-46B0DC648DF4",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Robyn, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Robyn! Looked up SWORD on Amazon — love the concept, electrolyte freeze pops are a clever angle in a crowded sports drink space. 225 reviews at 4.5 solid, but electrolyte brands that dominate this category usually have one thing in common: keyword density and A+ content match spend aggressively. I work with performance and health brands to close that gap — usually 3-4 fixable things in the listing that unlock conversion. Would it be okay if I send a quick 2.5-min Loom walking through what I'd prioritize first for SWORD? 👍"
+        },
+        {
+          "ts": 1798782243299,
+          "from": "us",
+          "text": "Hi Robyn, I looked deeper at your Amazon store — the branding is sharp, and your product line (Intense, Shield, Shield Zero) gives you positioning flexibility. Here's what I noticed: Most electrolyte brands leave 20-35% conversion on the table because their A+ content doesn't connect the \"why\" to specific use cases. Someone searching \"pre-workout hydration\" or \"recovery drink for job sites\" should land on your products, but your A+ doesn't make those connections clear. Example: Your \"20 min before workout\" angle is strong — but it's buried in A+ instead of baked into your keywords and listing hierarchy. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798782243299,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798782243299
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "chris-brown",
