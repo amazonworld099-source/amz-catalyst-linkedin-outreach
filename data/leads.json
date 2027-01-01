@@ -1583,14 +1583,57 @@
       "id": "maddy-fero",
       "first": "Maddy",
       "last": "Fero",
-      "brand": "Drink Raddy",
-      "niche": "Beverages",
-      "linkedin": "",
-      "store": "",
+      "brand": "Little Rad Things",
+      "niche": "Kids Apparel",
+      "linkedin": "https://www.linkedin.com/in/maddyfero/",
+      "store": "https://www.amazon.com/stores/LittleRadThings/page/B7E00469-2594-414B-88A4-1D7C51D54956",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Maddy, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Maddy! I checked out Little Rad Things on Amazon — love the brand concept and Kids' apparel is a great category, but it's also one where lifestyle imagery and social proof matter. Here's what I'm noticing: LFT has solid reviews (4.2★), but most kids' brands that scale fast are investing in A+ content that tells the story. I looked at your competition — they're getting keyword coverage around age ranges and use cases. I work with kids' brands to unlock that potential. Would it be okay if I send a quick breakdown. Worth reviewing?"
+        },
+        {
+          "ts": 1798790338376,
+          "from": "us",
+          "text": "Following up on the insights I mentioned. Kids' apparel is a competitive category, but brands that scale 2-3x faster do one thing differently: they connect each product to specific use cases and age groups. Here's what I noticed: Your reviews are solid (4.2★), but most kids' brands leave 20-30% conversion on the table because their A+ content doesn't speak to parent pain points. Parents searching \"toddler birthday outfit\" or \"comfortable kids apparel for sensitive skin\" should land on your products, but your A+ doesn't make those connections clear. Your brand has the foundation — it needs stronger keyword integration and storytelling around fit, comfort, and lifestyle. I put together a breakdown showing exactly what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798790338376,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798790338376
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "abdul-moiz",
