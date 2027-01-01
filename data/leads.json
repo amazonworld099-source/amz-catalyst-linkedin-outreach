@@ -1455,14 +1455,62 @@
       "id": "adriana-rosales",
       "first": "Adriana",
       "last": "Rosales",
-      "brand": "",
-      "niche": "Business Development",
-      "linkedin": "",
-      "store": "",
+      "brand": "Insane Glow",
+      "niche": "Clean Beauty/Skincare",
+      "linkedin": "https://www.linkedin.com/in/adriana-rosalesg/",
+      "store": "https://www.amazon.com/stores/InsaneGlow/page/7E3486C7-00D1-4264-83BE-9C3B3FD3FF95",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732564800000,
+          "from": "us",
+          "text": "Hi Adriana, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1732600740000,
+          "from": "them",
+          "text": "Thank you, Misbah"
+        },
+        {
+          "ts": 1732601700000,
+          "from": "us",
+          "text": "Your Welcome Adriana!"
+        },
+        {
+          "ts": 1798789665307,
+          "from": "us",
+          "text": "Hi Adriana, I looked at your Insane Glow Amazon store — love the clean science positioning and \"Biotech Skincare for Sensitive Skin\" angle. That's a powerful differentiator in a crowded market. Here's what I noticed: Most clean beauty brands leave 25-35% conversion on the table because their A+ content doesn't connect the \"why\" (biotech, Italy-made) to the customer journey. People searching \"clean skincare for sensitive skin\" or \"hypoallergenic vegan moisturizer\" should land on your products, but your A+ doesn't make those keyword connections clear. Your biotech story is gold — it needs stronger integration. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798789665307,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732564800000
+        },
+        {
+          "num": 2,
+          "sentAt": 1732601700000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798789665307
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "royce-campbell",
