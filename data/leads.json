@@ -1542,10 +1542,15 @@
           "ts": 1798789738729,
           "from": "them",
           "text": "happy New Year Misbah 🎉"
+        },
+        {
+          "ts": 1798789922957,
+          "from": "us",
+          "text": "Happy New Year, Royce! 🎉 Really appreciate that. Quick follow-up on the breakdown I mentioned — I noticed ZINVO's January traffic patterns suggest this is actually your peak selling season (gift returns + New Year resolutions = watch upgrades). The persona-based keyword strategy I put together could move immediate revenue. It shows exactly: Which keywords are leaving money on the table? How to restructure your A+ to hit each buyer persona. Quick wins for January conversion lift. Worth reviewing? I can send it over now."
         }
       ],
       "pains": [],
-      "updatedAt": 1798789738729,
+      "updatedAt": 1798789922957,
       "followUps": [
         {
           "num": 1,
@@ -1557,10 +1562,11 @@
         },
         {
           "num": 3,
-          "sentAt": 1798785040054
+          "sentAt": 1798785540000
         },
         {
-          "num": 4
+          "num": 4,
+          "sentAt": 1798789922957
         },
         {
           "num": 5
