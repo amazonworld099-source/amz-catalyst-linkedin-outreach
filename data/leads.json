@@ -1470,12 +1470,55 @@
       "last": "Campbell",
       "brand": "IDM",
       "niche": "Entertainment",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/royce-campbell-02a1a123a/",
+      "store": "https://www.amazon.com/stores/page/BFE9661F-CADA-4706-A06B-C4444EEF65BA",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Royce, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Royce! ZINVO's brand is strong — but luxury watches on Amazon need more than aesthetics. They need storytelling. Most premium watch brands are leaving conversion on the table because their A+ content doesn't sell the lifestyle, and their keyword strategy is weak. I spotted some things. Want to see what I'd fix first? 2.5-min Loom, no pitch"
+        },
+        {
+          "ts": 1798785040054,
+          "from": "us",
+          "text": "Following up on the insights I mentioned. I took another look at your ZINVO Amazon presence — the design is premium, but here's what jumped out: Luxury watch buyers on Amazon fall into 3 distinct personas: 1. Gift-givers searching \"luxury watch gift for men/women\" 2. Collectors searching \"premium chronograph\" or \"mechanical watch\" 3. Professionals searching \"formal wear watch\" or \"business watch\" Most luxury brands leave 30-45% conversion on the table because their A+ content doesn't speak to these specific personas. Your collections are strong — but your keywords and messaging need to connect each watch to the person buying it, not just the specs. I put together a quick breakdown showing exactly what'd move the needle. Want to take a look?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798785040054,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798785040054
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "maddy-fero",
