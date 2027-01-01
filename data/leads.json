@@ -1275,12 +1275,49 @@
       "last": "Green",
       "brand": "Vontelle Eyewear",
       "niche": "Fashion Accessories",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/tracy-v-green-89793a9/",
+      "store": "https://www.amazon.com/stores/VontelleEyewear/page/5CB1346B-253C-4DE5-91CB-113636B106EA",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732564800000,
+          "from": "us",
+          "text": "Hi Tracy, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798784358875,
+          "from": "us",
+          "text": "Hi Tracy, Thanks for connecting! I looked at your Vontelle Amazon store — love the positioning on \"Eyewear for Diverse Faces.\" Your Nickelodeon and Naevia's Magic Glasses collections are strong differentiators. Here's what I noticed: Most kids' eyewear brands leave 20-30% conversion on the table because their A+ content doesn't connect to parent pain points. Parents searching \"kids' glasses for sensitive faces\" or \"durable prescription frames ages 6-10\" should land on your products, but your A+ doesn't make those connections clear. Your diversity angle is a huge competitive advantage — it needs stronger keyword integration. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798784358875,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732564800000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798784358875
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "jennifer-eden",
