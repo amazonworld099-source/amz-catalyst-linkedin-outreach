@@ -1219,8 +1219,55 @@
       "store": "",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732564800000,
+          "from": "us",
+          "text": "Hi Jimmie, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1732600400000,
+          "from": "them",
+          "text": "Thanks Nice connection with you too 👍"
+        },
+        {
+          "ts": 1732622580000,
+          "from": "us",
+          "text": "You're welcome Jimmie!"
+        },
+        {
+          "ts": 1798783628353,
+          "from": "us",
+          "text": "Hi Jimmie, Thanks for the kind words! Quick question — do you sell physical products on Amazon, or is your focus primarily on entrepreneurship coaching/mentoring? I work specifically with Amazon brands on growth strategy, so want to make sure I'm reaching out to the right people. 👍"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798783628353,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732564800000
+        },
+        {
+          "num": 2,
+          "sentAt": 1732622580000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "tracy-green",
