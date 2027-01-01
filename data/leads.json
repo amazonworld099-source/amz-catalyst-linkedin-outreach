@@ -1520,7 +1520,7 @@
       "niche": "Entertainment",
       "linkedin": "https://www.linkedin.com/in/royce-campbell-02a1a123a/",
       "store": "https://www.amazon.com/stores/page/BFE9661F-CADA-4706-A06B-C4444EEF65BA",
-      "stage": "connected",
+      "stage": "replied",
       "profile": "Misbah",
       "messages": [
         {
@@ -1537,10 +1537,15 @@
           "ts": 1798785040054,
           "from": "us",
           "text": "Following up on the insights I mentioned. I took another look at your ZINVO Amazon presence — the design is premium, but here's what jumped out: Luxury watch buyers on Amazon fall into 3 distinct personas: 1. Gift-givers searching \"luxury watch gift for men/women\" 2. Collectors searching \"premium chronograph\" or \"mechanical watch\" 3. Professionals searching \"formal wear watch\" or \"business watch\" Most luxury brands leave 30-45% conversion on the table because their A+ content doesn't speak to these specific personas. Your collections are strong — but your keywords and messaging need to connect each watch to the person buying it, not just the specs. I put together a quick breakdown showing exactly what'd move the needle. Want to take a look?"
+        },
+        {
+          "ts": 1798789738729,
+          "from": "them",
+          "text": "happy New Year Misbah 🎉"
         }
       ],
       "pains": [],
-      "updatedAt": 1798785040054,
+      "updatedAt": 1798789738729,
       "followUps": [
         {
           "num": 1,
