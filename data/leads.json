@@ -1641,12 +1641,49 @@
       "last": "Wilson",
       "brand": "NO CAP! Soda Pop",
       "niche": "Beverages",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/vinnywilson/",
+      "store": "https://www.amazon.com/stores/NOCAPSodaPop/page/9FF7F2C5-62BB-4BEC-BA84-C8CC91047049",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733664000000,
+          "from": "us",
+          "text": "Hi Vinny, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hi Vinny, I looked at NO CAP! on Amazon — love the brand positioning and the community angle (#THEMOB). Zero-sugar beverages with a lifestyle narrative are resonating hard on Amazon right now. Here's what I noticed: Your brand has strong visual identity and flavor diversity (ICE, SOUR PUNCH collections), but most beverage brands leave 25-40% conversion on the table because their A+ content doesn't connect the \"why\" (electrolytes, lifestyle, community) to different purchase occasions. Customers searching \"zero sugar energy drink\" or \"sour candy soda\" or \"electrolyte soda for athletes\" should land on your products, but your A+ doesn't make those keyword connections clear. Your community story is gold — it needs stronger integration. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798791193975,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733664000000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "muhammad-shoaib",
