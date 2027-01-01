@@ -1893,12 +1893,49 @@
       "last": "Farmer",
       "brand": "Taos Bakes",
       "niche": "Food and Baking",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/michael-farmer-4615805/",
+      "store": "https://www.amazon.com/stores/TaosBakes/page/4596236E-E6DF-4B2A-A932-52FBE6574952",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733280000000,
+          "from": "us",
+          "text": "Hi Michael, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798792729371,
+          "from": "us",
+          "text": "Hi Michael, I looked at Taos Bakes on Amazon — love the \"snack better with real ingredients\" positioning. That resonates hard with health-conscious buyers, especially the clean-ingredient angle. Here's what I noticed: Your brand has strong product diversity and solid positioning, but most healthy snack brands leave 20-35% conversion on the table because their A+ content doesn't connect the lifestyle story to different buyer needs. Customers searching \"clean snack bars for busy mornings\" or \"organic energy bar for workouts\" or \"healthy on-the-go snack\" or \"gluten-free protein bars\" should land on your products, but your A+ doesn't make those lifestyle keyword connections clear. Your \"real ingredients\" story is gold — it needs stronger messaging integration to unlock that repeat-purchase potential. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798792729371,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733280000000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798792729371
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "herschy-sofer",
