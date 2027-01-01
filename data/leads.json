@@ -744,13 +744,55 @@
       "first": "Jedediah",
       "last": "Dyer",
       "brand": "Dyer Concepts",
-      "niche": "",
+      "niche": "Consulting/Coaching",
       "linkedin": "",
       "store": "",
-      "stage": "connected",
+      "stage": "replied",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Jedediah, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Jedediah! Thanks for being part of my LinkedIn! Quick question before I dive in — does Dyer Concepts sell physical products on Amazon, or is it more consulting/coaching focused? Asking because I work specifically with Amazon brands on growth strategy, so want to make sure I'm reaching out to the right people. 👍"
+        },
+        {
+          "ts": 1734393600000,
+          "from": "them",
+          "text": "I do not sell products on Amazon"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798781295611,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "stephen-hodge",
