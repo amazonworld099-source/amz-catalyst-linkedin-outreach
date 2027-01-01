@@ -968,12 +968,55 @@
       "last": "Brown",
       "brand": "Kitusafe.com",
       "niche": "Safety Products",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/chris-brown-470036324/",
+      "store": "https://www.amazon.com/stores/KitUSafe/page/ED78365E-B91B-4313-85BC-2238BC5EEAD3",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Chris, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Chris! As Director of Sales you're probably already tracking KitUSafe's Amazon numbers closely — but are the listings themselves keeping up with your sales targets? I spotted a few things in the listing that are likely costing you conversion — keyword gaps, title structure, and review velocity vs. competitors in the feminine hygiene space. Happy to send a quick Loom breaking it down. Worth 2.5 mins?"
+        },
+        {
+          "ts": 1798782975770,
+          "from": "us",
+          "text": "Hi Chris, I looked deeper at your Amazon store — strong product line diversity (Feminine, First Aid, Toilet, Shower, Dog Walk kits). Your tagline \"Wherever You Are We've Got You Covered\" is solid positioning, but here's what I noticed: Most convenience kit sellers leave 25-35% conversion on the table because their A+ content doesn't connect each kit to specific use cases. Someone searching \"office survival kit\" or \"travel essentials kit for business\" should land on your First Aid or Feminine Hygiene kits, but your A+ doesn't make those connections clear. Your use-case keyword opportunities are significant — workplace, travel, emergency prep, events. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798782975770,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798782975770
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "aida-rivera-carballo",
