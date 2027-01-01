@@ -1114,8 +1114,45 @@
       "store": "",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733188320000,
+          "from": "us",
+          "text": "Hi Matt, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798783399785,
+          "from": "us",
+          "text": "Hi Matt, Thanks for connecting! Quick question before I reach out — does Hoppn sell physical products on Amazon, or is the \"Shop by Color\" experience primarily on your own platform? I work specifically with Amazon brands on growth strategy, so want to make sure I'm reaching out to the right people. 👍"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798783399785,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733188320000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798783399785
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "victor-romero",
