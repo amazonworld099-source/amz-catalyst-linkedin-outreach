@@ -693,8 +693,51 @@
       "store": "",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Angel, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Angel! Thanks for connecting! Quick question — does Renew Wellness (or Safe n Simple) sell physical products on Amazon? I work specifically with Amazon brands on growth strategy, so want to make sure I'm reaching out to the right people. 🎯"
+        },
+        {
+          "ts": 1798781121848,
+          "from": "us",
+          "text": "Hi Angel, Quick follow-up — I looked at health & wellness brands on Amazon and noticed most leave 25-40% conversion on the table because of weak product education, poor lifestyle imagery, and missed keywords. If Renew Wellness is on Amazon, I'd love to show you what's working for top performers in your space. Are you the right person to chat with, or should I connect with your Amazon team?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798781121848,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798781121848
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "jedediah-dyer",
