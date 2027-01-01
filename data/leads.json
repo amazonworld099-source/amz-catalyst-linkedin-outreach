@@ -2111,14 +2111,51 @@
       "id": "noor-yaseen",
       "first": "Noor",
       "last": "Yaseen",
-      "brand": "Let's Date LLC",
-      "niche": "Dating Services",
-      "linkedin": "",
-      "store": "",
+      "brand": "Let's Date",
+      "niche": "Organic Food",
+      "linkedin": "https://www.linkedin.com/in/nyaseen88/",
+      "store": "https://www.amazon.com/stores/LetsDate/page/B7209D60-293C-4770-90BB-015CED8A9BB4",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733280000000,
+          "from": "us",
+          "text": "Hi Noor, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798794807766,
+          "from": "us",
+          "text": "Hi Noor, I looked at Let's Date on Amazon — love the organic date positioning and women-founder angle. Strong differentiator in the natural sweetener space. Here's what I noticed: Your A+ content doesn't connect the ingredient story to different buyer needs. Customers searching \"organic date syrup for baking,\" \"date paste for smoothies,\" or \"natural sugar alternative\" should land on your products, but your A+ doesn't make those keyword connections clear. Your health angle and founder story are gold — they need stronger messaging integration to unlock that health-conscious consumer conversion. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798794807766,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733280000000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798794807766
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "loren-castle",
