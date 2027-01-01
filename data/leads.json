@@ -2162,13 +2162,44 @@
       "first": "Loren",
       "last": "Castle",
       "brand": "Sweet Loren's",
-      "niche": "Food",
-      "linkedin": "",
-      "store": "",
+      "niche": "Food - Plant-Based",
+      "linkedin": "https://www.linkedin.com/in/loren-brill-castle/",
+      "store": "https://www.amazon.com/stores/SweetLorens/page/B098EE61-CA05-4CB9-A65B-BD776C1E457C",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1798795297288,
+          "from": "us",
+          "text": "Hi Loren, I looked at Sweet Loren's on Amazon — love the plant-based breakfast biscuit positioning and the multi-allergen-free approach. That's a powerful differentiator, especially with the founder story and national retailer presence. Here's what I noticed: Your brand has strong certifications (gluten-free, dairy-free, nut-free, vegan) and solid convenience positioning, but most allergen-free food brands leave 15-25% conversion on the table because their A+ content doesn't connect the breakfast-solution story to different buyer needs. Customers searching \"gluten-free plant-based breakfast\" or \"dairy-free vegan biscuits\" or \"on-the-go allergen-free snack\" or \"high-fiber breakfast biscuit\" should land on your products, but your A+ doesn't make those keyword connections clear. Your multiple certifications are gold — they need stronger integration to unlock that health-conscious, allergen-aware consumer conversion. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798795297288,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1798795297288
+        },
+        {
+          "num": 2
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "natalie-boyatt",
