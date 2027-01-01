@@ -856,12 +856,55 @@
       "last": "Milman",
       "brand": "MY PROTECT KIT",
       "niche": "Personal Care",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/darinmilman/",
+      "store": "https://www.amazon.com/stores/MYPROTECTKIT/page/DC69D71C-E4A0-4EDB-B2B1-84E75F0B1A58",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Darin, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Darin! MY PROTECT KIT is a solid concept — but in personal care kits, your conversion is probably leaving 25-30% on the table vs. top competitors. I spotted some things: A+ content storytelling, keyword gaps, and listing clarity on the bundle value prop. Want to see what I'd fix first? 2.5-min Loom, no pitch."
+        },
+        {
+          "ts": 1798781881525,
+          "from": "us",
+          "text": "Hi Darin, I looked deeper at your Amazon store — the branding is solid, and your use-case targeting (travel, hospital stays, events) is smart. But here's what I noticed: Most kit sellers leave 25-40% conversion on the table because they don't connect the \"why\" to each use case in A+ content, and they miss keyword opportunities around specific scenarios. Example: Someone searching \"hospital bag essentials\" or \"music festival packing kit\" should land on your Essentials Kit, but your A+ doesn't make that connection clear enough. I put together a quick breakdown of what'd move the needle. Want to take a look?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798781881525,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798781881525
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "robyn-zlotkin",
