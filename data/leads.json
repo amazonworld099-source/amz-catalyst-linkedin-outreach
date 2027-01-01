@@ -1028,8 +1028,51 @@
       "store": "",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Hi Aida, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1734393120000,
+          "from": "us",
+          "text": "Hey Aida! Thanks for connecting! Quick question before I reach out — does your company sell physical products on Amazon, or is it more software/consulting services? I work specifically with Amazon brands on growth strategy, so want to make sure I'm reaching out to the right people. 👍"
+        },
+        {
+          "ts": 1798783139179,
+          "from": "us",
+          "text": "Hi Aida, Thanks for clarifying! I noticed AMINGROWTH develops custom software solutions for businesses. Here's the thing — many software/consulting companies leave serious revenue on the table because they don't have a scalable way to reach Amazon sellers and e-commerce brands. Most Amazon sellers struggle with: inventory management, listing optimization, supply chain coordination. If your software solves any of these problems, Amazon sellers are a high-value market segment actively searching for solutions. I help connect solutions like yours with the right audiences. Worth a quick conversation to explore if there's an opportunity here?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798783139179,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1734393120000
+        },
+        {
+          "num": 3,
+          "sentAt": 1798783139179
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "sandra-cristin-torralbo",
