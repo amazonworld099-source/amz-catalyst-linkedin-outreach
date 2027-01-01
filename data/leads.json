@@ -612,12 +612,49 @@
       "last": "Esquenazi",
       "brand": "Josmo Shoe Corp",
       "niche": "Footwear",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/sammy-esquenazi-8aa12527/",
+      "store": "https://www.amazon.com/stores/Josmo/page/653AA191-4996-4FC0-9237-E3FDBC76EBB4",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1732419600000,
+          "from": "us",
+          "text": "Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798780372753,
+          "from": "us",
+          "text": "Hey Sammy! I looked up Josmo Shoe Corp on Amazon — solid brand with a great heritage. Footwear is one of the most competitive categories on the platform, but also one of the highest-converting.\n\nMost shoe brands I work with are leaving 20-30% conversion on the table because of listing imagery and keyword strategy.\n\nDid you ever shop Josmo in the 90s? I used a quick 2.5-min Loom walkthrough of what I'd prioritize for Josmo. Want me to send it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798780372753,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1732419600000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798780372753
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "angel-sajan",
