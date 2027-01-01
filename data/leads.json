@@ -1843,12 +1843,49 @@
       "last": "Rogers",
       "brand": "Origenere",
       "niche": "Beauty and Wellness",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/kristen-rogers-809226103/",
+      "store": "https://www.amazon.com/stores/Origenere/page/96B3508E-219B-4E2E-91C6-959E55393067",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733356800000,
+          "from": "us",
+          "text": "Hi Kristen, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798791983581,
+          "from": "us",
+          "text": "Hi Kristen, I looked at Origenere on Amazon — love the physician-formulated positioning and the clinical approach to beauty. That's a powerful differentiator in a crowded market, especially with the botanical science angle. Here's what I noticed: Your brand has strong product diversity (SEMPRE hair growth, NATURALE purity, ARANCIO skincare, NERO body scrub), but most premium beauty brands leave 20-30% conversion on the table because their A+ content doesn't connect the clinical story (physician-formulated, regenerative) to specific buyer needs. Customers searching \"physician formulated hair serum\" or \"botanical scalp treatment\" or \"clinical skincare for sensitive skin\" should land on your products, but your A+ doesn't make those keyword connections clear. Your clinical credibility is gold — it needs stronger messaging integration. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798791983581,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733356800000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798791983581
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "michael-farmer",
