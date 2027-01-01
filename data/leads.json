@@ -2063,12 +2063,49 @@
       "last": "Smith",
       "brand": "Innovative Pet Lab",
       "niche": "Pet Health",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/jamie-smith-959a3453/",
+      "store": "https://www.amazon.com/stores/InnovativePetLab/page/A08F19DC-DA69-4FE0-955E-F1BDB34D810E",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733280000000,
+          "from": "us",
+          "text": "Hi Jamie, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798794342930,
+          "from": "us",
+          "text": "Hi Jamie, I looked at Innovative Pet Lab on Amazon — love the \"wellness begins with the gut\" positioning and the at-home testing innovation. That's a powerful differentiator in the pet health space, especially the expert-backed, women-owned angle. Here's what I noticed: Your brand has strong product diversity and solid clinical positioning, but most pet health/wellness brands leave 20-30% conversion on the table because their A+ content doesn't connect the gut-health story to different pet owner needs. Pet owners searching \"at-home pet gut health test\" or \"dog intestinal health testing\" or \"cat digestive issues diagnosis\" or \"pet wellness testing kit\" should land on your products, but your A+ doesn't make those pain-point keyword connections clear. Your expert founder story and clinical approach are gold — they need stronger integration to unlock that trust-based conversion potential. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798794342930,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733280000000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798794342930
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "noor-yaseen",
