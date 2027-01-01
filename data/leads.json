@@ -1943,12 +1943,49 @@
       "last": "Sofer",
       "brand": "Mega Handles",
       "niche": "Hardware",
-      "linkedin": "",
-      "store": "",
+      "linkedin": "https://www.linkedin.com/in/herschy-sofer-092957a5/",
+      "store": "https://www.amazon.com/stores/MegaHandles/page/C251F4BD-DE8C-4C9D-8EF6-8BC4F3F0522F",
       "stage": "connected",
       "profile": "Misbah",
-      "messages": [],
-      "pains": []
+      "messages": [
+        {
+          "ts": 1733280000000,
+          "from": "us",
+          "text": "Hi Herschy, Thanks for connecting! Always nice to connect with fellow Amazon brand owners. Wishing you continued success and growth with your business! Looking forward to being in touch."
+        },
+        {
+          "ts": 1798793421001,
+          "from": "us",
+          "text": "Hi Herschy, I looked at Mega Handles on Amazon — love the \"first impressions start here\" positioning and the designer-focused narrative. That's a powerful differentiator in the home hardware space. Here's what I noticed: Your brand has strong product diversity and premium aesthetic positioning, but most high-end hardware brands leave 15-25% conversion on the table because their A+ content doesn't connect the designer story to different buyer needs. Customers searching \"luxury interior door handles\" or \"designer modern hardware for home renovation\" or \"premium brass door knobs for bathrooms\" or \"contemporary home hardware for new construction\" should land on your products, but your A+ doesn't make those lifestyle keyword connections clear. The \"most loved by designers\" positioning is gold — it needs stronger messaging integration to unlock that designer and architect audience. I put together a quick breakdown of what'd move the needle. Want to see it?"
+        }
+      ],
+      "pains": [],
+      "updatedAt": 1798793421001,
+      "followUps": [
+        {
+          "num": 1,
+          "sentAt": 1733280000000
+        },
+        {
+          "num": 2,
+          "sentAt": 1798793421001
+        },
+        {
+          "num": 3
+        },
+        {
+          "num": 4
+        },
+        {
+          "num": 5
+        },
+        {
+          "num": 6
+        },
+        {
+          "num": 7
+        }
+      ]
     },
     {
       "id": "soner-altun",
